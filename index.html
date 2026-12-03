@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174c37">
+  <meta name="description" content="Ensiklopedia mini enam tanaman: informasi, manfaat, dan perawatan.">
+  <title>Ruang Hijau — Ensiklopedia Tanaman</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Ruang Hijau beranda"><span class="brand-mark">✳</span><span>RUANG<span class="brand-light">HIJAU</span></span></a>
+    <a class="top-link" href="#koleksi">Jelajahi tanaman <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> KATALOG TANAMAN SEKOLAH</div>
+        <h1>Kenali tanaman.<br><em>Rawat kehidupan.</em></h1>
+        <p>Enam tanaman, enam cerita. Pindai QR Code untuk mengenal ciri, manfaat, dan cara merawatnya.</p>
+        <a class="primary-btn" href="#koleksi">Lihat koleksi <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+        <div class="hero-leaf leaf-a">✦</div><div class="hero-leaf leaf-b">❋</div>
+        <div class="hero-glass"><span>GROW<br>WITH<br>CARE</span><b>🌱</b></div>
+        <div class="hero-note">A little<br>more green</div>
+      </div>
+    </section>
+
+    <section class="intro-row" id="koleksi">
+      <div><div class="eyebrow">KOLEKSI PILIHAN</div><h2>Temukan tanamanmu</h2></div>
+      <p>Pilih salah satu kartu untuk membuka informasi lengkap dan QR Code khusus tanaman tersebut.</p>
+    </section>
+
+    <section class="plant-grid" id="plantGrid" aria-live="polite"></section>
+
+    <section class="howto">
+      <div class="howto-icon">⌁</div>
+      <div><div class="eyebrow">PANDUAN SINGKAT</div><h2>Satu tanaman, satu QR Code.</h2><p>Buka kartu tanaman, lalu pindai QR Code menggunakan kamera ponsel. QR Code akan mengarah langsung ke halaman tanaman yang dipilih.</p></div>
+    </section>
+
+    <footer><span>RUANG<span class="brand-light">HIJAU</span></span><span>Belajar merawat alam, dimulai dari sekitar.</span><span>© 2026</span></footer>
+  </main>
+
+  <div class="modal-backdrop" id="modal" aria-hidden="true">
+    <article class="detail-panel" role="dialog" aria-modal="true" aria-labelledby="detailName">
+      <button class="close-btn" id="closeModal" aria-label="Tutup">×</button>
+      <div class="detail-image-wrap"><img id="detailImage" alt=""><span class="image-tag">PANDUAN TANAMAN</span></div>
+      <div class="detail-content">
+        <div class="eyebrow" id="detailCategory">TANAMAN</div>
+        <h2 id="detailName"></h2><p class="latin" id="detailLatin"></p>
+        <div class="detail-columns">
+          <section><h3>Informasi tanaman</h3><p id="detailInfo"></p><h3>Khasiat atau manfaat</h3><ul id="detailBenefits"></ul><h3>Sebagai tanaman hias</h3><p id="detailOrnamental"></p><h3>Cara perawatan</h3><ul id="detailCare"></ul></section>
+          <aside class="qr-side"><div class="qr-heading">QR CODE TANAMAN</div><div class="qr-box" id="detailQr"></div><p>Pindai untuk membuka halaman informasi ini.</p><button class="download-btn" id="downloadQr">Unduh QR Code</button><div class="qr-hint" id="qrHint"></div></aside>
+        </div>
+        <p class="disclaimer" id="detailNote"></p>
+      </div>
+    </article>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
